@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/GMS MASSA.jpg" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Contact - GMS</title>
+</head>
+<body>
+
+    <header>
+        <div class="interface">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/GMS MASSA.jpg" alt="Logo EU">
+                </a>
+            </div>
+            
+            <nav class="menu-desktop" id="menu-mobile">
+                <div class="btn-fechar">
+                    <i class="bi bi-x-lg"></i>
+                </div>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#specialties">Specialties</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="UIplayground.html">UI Playground</a></li>
+                    <li class="mobile-only"><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="btn-contato-header">
+                <a href="contact.html">
+                    <button>Contact</button>
+                </a>
+            </div>
+
+            <div class="btn-abrir-menu" id="btn-menu">
+                <i class="bi bi-list"></i>
+            </div>
+
+            <div class="overlay-menu" id="overlay-menu"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="contato">
+            <div class="interface">
+                <div class="flex">
+                    
+                    <div class="contato-info reveal">
+                        <h2>GET IN TOUCH</h2>
+                        <p>Feel free to reach out if you want to chat about new projects, opportunities, or just exchange ideas.</p>
+                        
+                        <div class="redes-sociais">
+                            <a href="https://www.linkedin.com/in/guilherme-serrano-4068bb222/"><i class="bi bi-linkedin"></i></a>
+                            <a href="https://github.com/guiserranodev1"><i class="bi bi-github"></i></a>
+                            <a href="https://www.instagram.com/serranogui_/"><i class="bi bi-instagram"></i></a>
+                        </div>
+                        
+                        <p class="email-direto">ggserranodev@gmail.com</p>
+                    </div>
+
+                    <div class="contato-form reveal">
+                        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted) {alert('Message sent successfully!'); document.getElementById('form-contato').reset();}"></iframe>
+
+                        <form id="form-contato" 
+                              action="https://docs.google.com/forms/d/e/1FAIpQLSe_d4S-tZaDDQAWG5WU6eCODzCSI7MOF4waRuEhXqdycCOtWg/formResponse" 
+                              method="POST" 
+                              target="hidden_iframe" 
+                              onsubmit="submitted=true;">
+                            
+                            <input type="text" name="entry.2090688947" placeholder="Your full name" required>
+                            <input type="email" name="entry.320395722" placeholder="Your email" required>
+                            <input type="text" name="entry.514646608" placeholder="Phone number" required>
+                            <textarea name="entry.2101853663" placeholder="Your message" required></textarea>
+                            
+                            <div class="btn-enviar">
+                                <input type="submit" value="SEND">
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="text/javascript">
+        var submitted = false;
+    </script>
+    
+    <script src="menu.js" defer></script>
+
+</body>
+</html>
